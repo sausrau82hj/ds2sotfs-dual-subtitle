@@ -1,4 +1,4 @@
-# Dual Title — *DARK SOULS II: Scholar of the First Sin*
+# Dual Subtitle — *DARK SOULS II: Scholar of the First Sin*
 
 NPC dialogue, cutscene narration and area names drawn in two languages: Simplified Chinese on top, English below.
 Everything else follows the game language.
