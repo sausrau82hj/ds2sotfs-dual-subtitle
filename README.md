@@ -1,7 +1,7 @@
 # Dual Title — *DARK SOULS II: Scholar of the First Sin*
 
-Simplified Chinese on top, English below. NPC dialogue, cutscene narration and area names.
-Both language slots carry the same files, so the in-game language setting changes nothing.
+NPC dialogue, cutscene narration and area names drawn in two languages: Simplified Chinese on top, English below.
+Everything else follows the game language.
 
 ## Install
 
@@ -16,15 +16,17 @@ Delete `mods\`, `dinput8.dll` and `modengine.ini`. No game file is modified.
 
 ## What changes
 
-| Path | Content |
-|---|---|
-| `mods\menu\text\chinese\`, `mods\menu\text\english\` | 70 FMGs per slot. Simplified Chinese; the 27 dialogue and subtitle FMGs carry English on a second line. |
-| `mods\menu\tex\icon\mapname\chinese\`, `...\english\` | 52 area-name banners, 3072×192 (2× vanilla), Chinese over English. |
-| `mods\font\Chinese\` | Simplified Chinese font atlas. |
+| | Chinese (game language) | English (game language) |
+|---|---|---|
+| Dialogue + narration (27 FMGs) | Chinese over English | Chinese over English |
+| Menus, items, prompts (43 FMGs) | Simplified Chinese | English (vanilla) |
+| Area names (52 banners) | Chinese over English, 3072×192 | Chinese over English, 3072×192 |
+
+`mods\font\` carries the Simplified Chinese atlas in **both** `Chinese` and `English` — the English slot needs CJK glyphs for the Chinese line of the dialogue. Latin text in English mode therefore renders with that atlas's Latin glyphs rather than the vanilla English typeface.
 
 ## Notes
 
-- The game language can stay on Chinese or English — both slots hold the same files.
+- The game language can be Chinese or English; the two slots are prepared differently, as above.
 - Five FMGs with no translatable text (`staffroll`, `pluralselect`, `shop`, `bloodmes/m10_02_00_00`, `talk/m50_36_00_00`) are passed through unchanged.
 - Two English-only area names (`map_name_503760`, `map_name_503770`) stay vanilla; the source text pack has no Chinese counterpart.
 - ModEngine blocks network access by default (`blockNetworkAccess=1` in `modengine.ini`). Turning it off risks a ban.
