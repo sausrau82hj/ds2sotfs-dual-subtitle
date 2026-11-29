@@ -28,15 +28,14 @@ Delete `mods\`, `dinput8.dll` and `modengine.ini`. No game file is modified.
 
 - The game language can be Chinese or English; the two slots are prepared differently, as above.
 - Five FMGs with no translatable text (`staffroll`, `pluralselect`, `shop`, `bloodmes/m10_02_00_00`, `talk/m50_36_00_00`) are passed through unchanged.
-- Two English-only area names (`map_name_503760`, `map_name_503770`) stay vanilla; the source text pack has no Chinese counterpart.
 - ModEngine blocks network access by default (`blockNetworkAccess=1` in `modengine.ini`). Turning it off risks a ban.
 - Other mods that also need `dinput8.dll` have to move to their own loader.
 
 ## Credits
 
-- Simplified Chinese text and font atlas: **Simplified Chinese Fonts and Texts with Translation Fixes** by 云端的往事, uploaded by Recurrere — <https://www.nexusmods.com/darksouls2/mods/1311>
-- Mod Engine: Katalash — <https://www.nexusmods.com/darksouls2/mods/1817>
-- Typefaces used by the source font pack: Dream Han Serif, Source Han Serif, Source Han Sans (SIL Open Font License)
+- Simplified Chinese text and font atlas: *[Simplified Chinese Fonts and Texts with Translation Fixes](https://www.nexusmods.com/darksouls2/mods/1311)* by *[云端的往事](https://www.nexusmods.com/darksouls2/mods/1311)*, uploaded by *[Recurrere](https://www.nexusmods.com/darksouls2/users/225260736)*
+- Mod Engine: *[Katalash](https://www.nexusmods.com/darksouls2/mods/1817)*
+- Typefaces used by the source font pack: [Dream Han Serif](https://github.com/Pal3love/dream-han-cjk), [Source Han Serif](https://github.com/adobe-fonts/source-han-serif), [Source Han Sans](https://github.com/adobe-fonts/source-han-sans) (SIL Open Font License)
 
 ## License
 
