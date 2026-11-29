@@ -5,9 +5,9 @@ Everything else follows the game language.
 
 ## Install
 
-Requires [ModEngine2 for DS2 SotFS](https://www.nexusmods.com/darksouls2/mods/1817).
+Requires [ModEngine-DS2-Compatible](https://github.com/rainergeis/ModEngine-DS2-Compatible).
 
-1. Copy `dinput8.dll` and `modengine.ini` from ModEngine2 into the game folder — the one that contains `DarkSoulsII.exe`.
+1. Copy `dinput8.dll` and `modengine.ini` from ModEngine into the game folder — the one that contains `DarkSoulsII.exe`.
 2. Copy the `mods` folder from this archive into the same place.
 
 ## Uninstall
@@ -33,8 +33,8 @@ Delete `mods\`, `dinput8.dll` and `modengine.ini`. No game file is modified.
 
 ## Credits
 
-- Simplified Chinese text and font atlas: *[Simplified Chinese Fonts and Texts with Translation Fixes](https://www.nexusmods.com/darksouls2/mods/1311)* by *[云端的往事](https://www.nexusmods.com/darksouls2/mods/1311)*, uploaded by *[Recurrere](https://www.nexusmods.com/darksouls2/users/225260736)*
-- Mod Engine: *[Katalash](https://www.nexusmods.com/darksouls2/mods/1817)*
+- Simplified Chinese text and font atlas: [Simplified Chinese Fonts and Texts with Translation Fixes](https://www.nexusmods.com/darksouls2/mods/1311) by *[云端的往事](https://www.nexusmods.com/darksouls2/mods/1311)*, uploaded by *[Recurrere](https://www.nexusmods.com/darksouls2/users/225260736)*
+- Mod Engine: *[rainergeis](https://github.com/rainergeis/ModEngine-DS2-Compatible)* (ModEngine-DS2-Compatible)
 - Typefaces used by the source font pack: [Dream Han Serif](https://github.com/Pal3love/dream-han-cjk), [Source Han Serif](https://github.com/adobe-fonts/source-han-serif), [Source Han Sans](https://github.com/adobe-fonts/source-han-sans) (SIL Open Font License)
 
 ## License
